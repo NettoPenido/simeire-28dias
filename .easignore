@@ -1,0 +1,21 @@
+# Node / Expo
+node_modules
+.expo
+dist
+build
+web-build
+
+# Logs
+*.log
+
+# OS / Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Avoid scanning user/system folders (Windows EPERM issues)
+AppData
+**/AppData/**
+**/ElevatedDiagnostics/**
+**/Local/ElevatedDiagnostics/**
+C:\Users\Dell\AppData\Local\ElevatedDiagnostics
